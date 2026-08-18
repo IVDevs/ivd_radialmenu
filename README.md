@@ -1,6 +1,6 @@
 # ivd_radialmenu
 
-A hold-to-open hex-grid radial quick-access menu for IVDevs servers. Hold the open key, hover an option, release to select — or click through with a mouse. Supports nested submenus, per-action permission gating, and automatic pagination.
+A hold-to-open hex-grid radial quick-access menu for HMP servers. Hold the open key, hover an option, release to select — or click through with a mouse. Supports nested submenus, per-action permission gating, and automatic pagination.
 
 ## Features
 
@@ -12,9 +12,6 @@ A hold-to-open hex-grid radial quick-access menu for IVDevs servers. Hold the op
 - Dispatches into other resources' toggle exports, so the menu itself carries no feature logic
 
 ## Requirements
-
-- IVDevs framework runtime (`Game`, `Thread`, `Events`, `WebUI`, `Console`, `Resource` APIs)
-- `ivd_core` — provides `GetLocalPlayerData()`, used for group-based permission checks ([`client/sc_bridge.lua`](client/sc_bridge.lua))
 - Any resource referenced by your configured actions (by default: `ivd_inventory`, `ivd_phone`, `ivd_animations`, `ivd_documents`, `ivd_admin`) — remove or edit the entries you don't have installed
 
 ## Installation
