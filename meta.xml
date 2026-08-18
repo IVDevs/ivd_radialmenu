@@ -1,0 +1,14 @@
+<name>ivd_radialmenu</name>
+<description>Hold-F3 hex-grid radial quick-access menu for jumping into inventory, phone, animations, personal documents, and admin tools, with group-gated visibility and submenu navigation.</description>
+<creator>IVDevs</creator>
+<version>1.0.0</version>
+<meta type="lua">
+	<script type="shared" src="config/sh_config.lua" />
+
+	<script type="client" src="client/sc_bridge.lua" />
+	<script type="client" src="client/sc_main.lua" />
+
+	<file src="client/ui/radial.html" />
+	<file src="client/ui/radial.css" />
+	<file src="client/ui/radial.js" />
+</meta>
